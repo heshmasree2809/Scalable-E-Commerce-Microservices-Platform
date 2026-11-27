@@ -1,2 +1,2 @@
 show databases;
-l;
+l
