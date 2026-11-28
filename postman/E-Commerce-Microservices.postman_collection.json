@@ -6,7 +6,7 @@
   },
   "variable": [
     { "key": "baseUrl", "value": "http://localhost:8080" },
-    { "key": "productId", "value": "10" },
+    { "key": "productId", "value": "0" },
     { "key": "orderId", "value": "1" }
   ],
   "item": [
