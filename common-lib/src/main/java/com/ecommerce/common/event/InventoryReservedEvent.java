@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class InventoryReservedEvent {
-    private Long orderId;;;
+    private Long orderId;;
     private Long userId;
     private boolean reservationSuccessful;
     private String message;
