@@ -3,7 +3,7 @@ FROM maven:3.9-amazoncorretto-17-alpine AS build
 
 WORKDIR /workspace
 
-COPY pom.xml pom.xmll
+COPY pom.xml pom.xml
 COPY common-lib/pom.xml common-lib/pom.xml
 COPY order-service/pom.xml order-service/pom.xml
 COPY common-lib/src common-lib/src
