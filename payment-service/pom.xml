@@ -42,7 +42,7 @@
             <artifactId>spring-kafka</artifactId>
         </dependency>
 
-        <dependency>>
+        <dependency>
             <groupId>com.ecommerce</groupId>
             <artifactId>common-lib</artifactId>
         </dependency>
