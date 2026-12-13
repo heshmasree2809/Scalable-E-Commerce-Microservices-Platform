@@ -14,7 +14,7 @@ RUN mvn -f common-lib/pom.xml clean install -DskipTests
 RUN mvn -f product-service/pom.xml clean package -DskipTests
 
 # -------- Runtime Stage --------
-FROM amazoncorretto:17-alpine-jdkkk
+FROM amazoncorretto:17-alpine-jdkk
 
 WORKDIR /app
 
